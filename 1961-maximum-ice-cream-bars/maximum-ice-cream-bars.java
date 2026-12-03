@@ -5,9 +5,14 @@ class Solution {
         int count = 0;
         for(int i = 0; i < costs.length; i++)
         {
-            if(sum + costs[i] <= coins)
+            // if(sum + costs[i] <= coins)
+            // {
+            //     sum = sum + costs[i];
+            //     count++;
+            // }
+            if(costs[i] <= coins)
             {
-                sum = sum + costs[i];
+                coins = coins - costs[i];
                 count++;
             }
             else
