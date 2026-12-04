@@ -17,20 +17,15 @@ class Solution {
 
 
 
-    // using DP => Tabulation (bottom up approach)
+    // using DP => Tabulation (bottom up approach)   Time complexity : O(n)
     int dp[] = new int[n+1];
     dp[0] = 1;
 
-    if(n == 0)
-    {
-        return 1;
-    }
-   
     for(int i = 1; i <= n; i++)
     {
         if(i == 1)
         {
-            dp[i] = dp[i-1];
+            dp[i] = dp[i-1] + 0;
         }
         else
         {
